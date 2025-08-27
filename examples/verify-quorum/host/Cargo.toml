@@ -26,6 +26,7 @@ dotenv.workspace = true
 secp256k1 = { version = "0.30", features = ["recovery", "global-context", "rand"]}
 rand_core = "0.6.4"
 rand_chacha = "0.3.1"
+rsp-primitives.workspace = true
 
 # sp1
 sp1-sdk.workspace = true
